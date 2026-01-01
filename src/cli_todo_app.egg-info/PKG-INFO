@@ -1,0 +1,115 @@
+Metadata-Version: 2.4
+Name: cli-todo-app
+Version: 1.0.0
+Summary: A CLI-based To-Do List application
+Home-page: 
+Author: Spec Kit Plus
+Author-email: 
+License: MIT
+Keywords: cli,todo,productivity
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+Dynamic: author
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: keywords
+Dynamic: license
+Dynamic: requires-python
+Dynamic: summary
+
+# CLI-Based To-Do List Application (Python)
+
+A simple and efficient command-line interface to-do list application that allows you to manage your tasks directly from the terminal. This is the Python version of the original JavaScript application.
+
+## Features
+
+- Add new to-do tasks
+- List all tasks with status indicators
+- Mark tasks as completed or incomplete
+- Delete tasks by identifier
+- Persistent storage using a local JSON file
+
+## Installation
+
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd cli-todo-app
+```
+
+2. Install the package:
+```bash
+pip install -e .
+```
+
+## Usage
+
+### Add a new task
+```bash
+todo add "Buy groceries"
+```
+
+### List all tasks
+```bash
+todo list
+```
+
+### Mark a task as completed
+```bash
+todo complete 1
+# or
+todo done 1
+```
+
+### Mark a completed task as incomplete
+```bash
+todo incomplete 1
+# or
+todo undo 1
+```
+
+### Delete a task
+```bash
+todo delete 1
+# or
+todo remove 1
+```
+
+### Get help
+```bash
+todo --help
+```
+
+## Storage
+
+Tasks are stored in a JSON file located at `~/.todo.json` in your home directory.
+
+## Commands
+
+- `todo add <description>` - Add a new task
+- `todo list` - List all tasks with status indicators
+- `todo complete <id>` or `todo done <id>` - Mark a task as completed
+- `todo incomplete <id>` or `todo undo <id>` - Mark a task as incomplete
+- `todo delete <id>` or `todo remove <id>` - Delete a task by ID
+
+## Development
+
+To run in development mode:
+```bash
+python main.py [command]
+```
+
+## License
+
+MIT

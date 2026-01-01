@@ -1,0 +1,23 @@
+{
+  "name": "cli-todo-app",
+  "version": "1.0.0",
+  "description": "A CLI-based To-Do List application",
+  "main": "src/cli/index.js",
+  "bin": {
+    "todo": "src/cli/index.js"
+  },
+  "scripts": {
+    "start": "node src/cli/index.js",
+    "test": "jest",
+    "dev": "node src/cli/index.js"
+  },
+  "keywords": ["cli", "todo", "productivity"],
+  "author": "Spec Kit Plus",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
